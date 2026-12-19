@@ -1,0 +1,38 @@
+{
+  "model": "gpt2",
+  "limit": null,
+  "seconds": 1099,
+  "lm_eval_version": "0.4.9.1",
+  "results": {
+    "arc_easy": {
+      "acc,none": 0.43813131313131315,
+      "acc_stderr,none": 0.010180937100600076,
+      "acc_norm,none": 0.3947811447811448,
+      "acc_norm_stderr,none": 0.010030038935883607
+    },
+    "hellaswag": {
+      "acc,none": 0.2891854212308305,
+      "acc_stderr,none": 0.004524575892952919,
+      "acc_norm,none": 0.31139215295757816,
+      "acc_norm_stderr,none": 0.004621163476949168
+    },
+    "lambada_openai": {
+      "perplexity,none": 40.055415393167934,
+      "perplexity_stderr,none": 1.5026691644532941,
+      "acc,none": 0.32563555210556955,
+      "acc_stderr,none": 0.006528678957835451
+    },
+    "piqa": {
+      "acc,none": 0.6289445048966268,
+      "acc_stderr,none": 0.011271222398600523,
+      "acc_norm,none": 0.6251360174102285,
+      "acc_norm_stderr,none": 0.011294565805619015
+    },
+    "wikitext": {
+      "word_perplexity,none": 37.369831090811154,
+      "byte_perplexity,none": 1.9682003868628966,
+      "bits_per_byte,none": 0.9768771121487226
+    }
+  },
+  "device": "mps (fp32)"
+}

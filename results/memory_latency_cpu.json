@@ -1,0 +1,35 @@
+{
+  "device": "cpu",
+  "dtype": "float32",
+  "steps_timed": 32,
+  "rows": [
+    {
+      "context": 1024,
+      "sparrow_state_mb": 31.5,
+      "sparrow_ms_per_token": 14.37,
+      "kv_cache_mb": 74.53,
+      "transformer_ms_per_token": 8.27
+    },
+    {
+      "context": 4096,
+      "sparrow_state_mb": 31.5,
+      "sparrow_ms_per_token": 14.27,
+      "kv_cache_mb": 290.53,
+      "transformer_ms_per_token": 11.32
+    },
+    {
+      "context": 16384,
+      "sparrow_state_mb": 31.5,
+      "sparrow_ms_per_token": 14.25,
+      "kv_cache_mb": 1154.53,
+      "transformer_ms_per_token": 24.66
+    },
+    {
+      "context": 32768,
+      "sparrow_state_mb": 31.5,
+      "sparrow_ms_per_token": 14.25,
+      "kv_cache_mb": 2306.53,
+      "transformer_ms_per_token": 42.1
+    }
+  ]
+}

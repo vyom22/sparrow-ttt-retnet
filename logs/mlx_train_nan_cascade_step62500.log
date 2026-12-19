@@ -1,0 +1,28 @@
+Model parameters: 151.9M
+  Loaded latest checkpoint: step=62500, val_loss=3.6928
+  Resuming from step 62501  (best_val_loss initialised to 3.6928)
+Training: 200000 steps, effective batch 8192 tokens
+Dtype: mlx.core.float16, Loss scale: 128.0
+Checkpoints → checkpoints/
+
+  Step | Train Loss |   Val Loss |           LR |   Tok/s |  GradNorm
+------------------------------------------------------------------------
+ 62501 |     NaN    |     -      |   0.00013029 |    1019 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62504 |     NaN    |     -      |   0.00013029 |    1567 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62509 |     NaN    |     -      |   0.00013028 |    1641 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62510 |     3.6081 |     -      |   0.00013028 |    1962 |      2.64
+ 62513 |     NaN    |     -      |   0.00013028 |    1592 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62514 |     NaN    |     -      |   0.00013028 |    2061 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62517 |     NaN    |     -      |   0.00013028 |    1309 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62520 |     3.6628 |     -      |   0.00013028 |    1322 |      3.64
+ 62521 |     NaN    |     -      |   0.00013028 |    1699 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62523 |     NaN    |     -      |   0.00013028 |    1766 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62527 |     NaN    |     -      |   0.00013027 |    1251 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62528 |     NaN    |     -      |   0.00013027 |    2209 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62530 |     3.6680 |     -      |   0.00013027 |    1428 |      2.82
+ 62531 |     NaN    |     -      |   0.00013027 |    1360 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62534 |     NaN    |     -      |   0.00013027 |    1446 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62537 |     NaN    |     -      |   0.00013027 |    1690 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62538 |     NaN    |     -      |   0.00013027 |    1881 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62540 |     NaN    |     -      |   0.00013027 |    1068 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved
+ 62541 |     NaN    |     -      |   0.00013027 |    1369 |       NaN  ✗ NaN/Inf in grad_norm — step SKIPPED, weights preserved

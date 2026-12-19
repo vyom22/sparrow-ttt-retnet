@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the weights, please cite it as below."
+type: software
+title: "Sparrow: a 154M-parameter TTT-RetNet language model"
+version: 1.0.0
+date-released: 2026-12-20
+license: Apache-2.0
+repository-code: "https://github.com/vyom22/sparrow-ttt-retnet"
+authors:
+  - given-names: Vyom
+abstract: >-
+  Sparrow is a 151.9M-parameter decoder-only language model that replaces softmax
+  attention with Multi-Scale Retention and TTT-Linear layers. It is trained in parallel
+  and generates recurrently with a constant 31.5 MB state. The release includes the
+  weights, the training and evaluation code, the training logs, a long-context analysis,
+  and the Sparrow-64k tokenizer for Indian languages.
+keywords:
+  - language model
+  - retention
+  - RetNet
+  - test-time training
+  - TTT
+  - recurrent neural network
+  - non-transformer
+  - tokenizer
+  - Indic languages

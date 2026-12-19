@@ -1,0 +1,193 @@
+Model parameters: 151.9M
+  Loaded latest checkpoint: step=58000, val_loss=3.8209
+  Loaded: step=58000, val_loss=3.8209
+
+
+────────────────────────────────────────────────────────────
+  TEST 5 — Generation: Long Prompts × 3 Temp/TopK Settings
+────────────────────────────────────────────────────────────
+
+  ── Prompt: [news] (96 tok + BOS prefix) ──
+  "The United Nations Climate Change Conference brought together heads of state and..."
+
+    focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)  [FAIL]
+    repeat=97.3%  unique=2.7%  gen=103.2 tok/s  total=169.9 tok/s  (1.45s)
+    → "<|endoftext|>
+
+ of of of of of in of of of of of of of of of of of of of of of of of of of of of of of of of of of of of"
+
+    balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)  [FAIL]
+    repeat=34.0%  unique=15.3%  gen=103.1 tok/s  total=169.7 tok/s  (1.46s)
+    → "<|endoftext|>: in of: A: in:: ::::::::::::::: a: A: may: – not -A is not; - - - - - - ... - - - - - -... - - - - - -? - "
+
+    creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)  [OK]
+    repeat=20.7%  unique=28.7%  gen=104.5 tok/s  total=172.0 tok/s  (1.44s)
+    → "<|endoftext|>
+
+ of state in
+
+
+ of name
+
+ of name
+
+ of in
+
+ of name of person
+
+
+ of of name of are
+
+
+ of person
+
+
+ of nam"
+
+  ── Prompt: [science] (100 tok + BOS prefix) ──
+  "Recent advances in protein structure prediction using transformer-based deep lea..."
+
+    focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)  [FAIL]
+    repeat=70.7%  unique=4.0%  gen=105.1 tok/s  total=175.9 tok/s  (1.43s)
+    → "
+
+
+ in development
+
+in in
+
+ in in
+
+ in in
+
+ in in in
+
+ in in in in in in in in in in in in in in in in in in in in in in"
+
+    balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)  [FAIL]
+    repeat=20.7%  unique=14.7%  gen=103.0 tok/s  total=172.4 tok/s  (1.46s)
+    → "
+
+
+
+
+
+ the
+
+ of the
+
+
+
+
+
+ the of
+
+
+
+
+
+ 
+
+
+
+
+.---...-----.-.... a----. for---, includes: a: a: a: a: a:: a:: a: a::: a a:"
+
+    creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)  [FAIL]
+    repeat=35.3%  unique=11.3%  gen=106.5 tok/s  total=178.2 tok/s  (1.41s)
+    → "
+
+
+ in development
+
+in to to
+
+ in in to
+
+
+ in in
+
+ in in in
+
+ in in in
+
+ in in
+
+ in in in in in in in in in in in in in "
+
+  ── Prompt: [fiction] (114 tok + BOS prefix) ──
+  "The lighthouse had stood at the edge of the rocky peninsula for nearly two centu..."
+
+    focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)  [FAIL]
+    repeat=90.7%  unique=8.7%  gen=103.4 tok/s  total=182.8 tok/s  (1.45s)
+    → "
+ of to to to be in from from from from from from led from from from from from from near between from from from from met"
+
+    balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)  [FAIL]
+    repeat=88.0%  unique=8.7%  gen=103.4 tok/s  total=182.6 tok/s  (1.45s)
+    → "
+ of at: at from from from by at at from on between from from from from from from from from from from from near from fro"
+
+    creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)  [OK]
+    repeat=19.3%  unique=34.7%  gen=106.2 tok/s  total=187.7 tok/s  (1.41s)
+    → "
+ in with to for in from with to in where in from from from in where going in to between with in near from from from fro"
+
+  ── Prompt: [technical] (105 tok + BOS prefix) ──
+  "Large language models are trained by minimising the cross-entropy loss between t..."
+
+    focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)  [FAIL]
+    repeat=42.7%  unique=27.3%  gen=103.8 tok/s  total=177.2 tok/s  (1.44s)
+    → "
+S S M M J M(K) ,n & /N *(K),and+ +9k/@((K,c/th /((((z((((((((((((((([((((((((((((((((((((((((((((((((((((((((( 
+ $ ,_ x"
+
+    balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)  [FAIL]
+    repeat=29.3%  unique=18.0%  gen=100.9 tok/s  total=172.3 tok/s  (1.49s)
+    → "
+Oes : : : : : = : : : : : : : : : : : : : ? : - : : : - . : - - - - - - A - - - - - -: - - - - - -/ - - - - - -- may - "
+
+    creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)  [FAIL]
+    repeat=50.7%  unique=19.3%  gen=101.6 tok/s  total=173.3 tok/s  (1.48s)
+    → "S. JJ M M MJJJJ study and true & (on / + / & & &and & / &and - / / &/us / / / / / / / / / / / / / / / / / / / / / / / / "
+
+  ── Prompt: [history] (106 tok + BOS prefix) ──
+  "The fall of the Western Roman Empire in 476 AD marked the end of classical antiq..."
+
+    focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)  [OK]
+    repeat=33.3%  unique=26.0%  gen=103.6 tok/s  total=177.5 tok/s  (1.45s)
+    → "
+7 6 7 889913147c4C67777777777 globalC C(C) 4 4 4 Vpzvjch chgzet v ad j Ch c m Ch zCh St p Ch Ch Ch Ch Ch Ch Ch Ch Ch Ch"
+
+    balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)  [OK]
+    repeat=9.3%  unique=52.7%  gen=103.9 tok/s  total=178.0 tok/s  (1.44s)
+    → "
+Catc C6 de At Central Western European meten Onat South Central Open Red At central NationalAt North Southern Per At Bl"
+
+    creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)  [OK]
+    repeat=26.0%  unique=35.3%  gen=104.2 tok/s  total=178.5 tok/s  (1.44s)
+    → "
+
+on the central meaning (as), from central Central influence between), from metizol, control relationship through North"
+
+  Genre        Setting                                               Repeat  Unique  Gen tok/s Result
+  ----------------------------------------------------------------------------------------------------
+    news         focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)   97.3%   2.7%     103.2    FAIL
+    news         balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)   34.0%  15.3%     103.1    FAIL
+  ✅news         creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)   20.7%  28.7%     104.5      OK
+    science      focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)   70.7%   4.0%     105.1    FAIL
+    science      balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)   20.7%  14.7%     103.0    FAIL
+    science      creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)   35.3%  11.3%     106.5    FAIL
+    fiction      focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)   90.7%   8.7%     103.4    FAIL
+    fiction      balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)   88.0%   8.7%     103.4    FAIL
+  ✅fiction      creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)   19.3%  34.7%     106.2      OK
+    technical    focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)   42.7%  27.3%     103.8    FAIL
+    technical    balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)   29.3%  18.0%     100.9    FAIL
+    technical    creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)   50.7%  19.3%     101.6    FAIL
+  ✅history      focused  (temp=0.3, top_k=10,  min_p=0.05, rep=1.3)   33.3%  26.0%     103.6      OK
+  ✅history      balanced (temp=0.7, top_k=40,  min_p=0.05, rep=1.2)    9.3%  52.7%     103.9      OK
+  ✅history      creative (temp=1.0, top_k=100, min_p=0.02, rep=1.1)   26.0%  35.3%     104.2      OK
+
+  ❌ FAIL
+
+  Generation test: ❌ FAIL

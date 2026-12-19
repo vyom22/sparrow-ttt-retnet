@@ -1,0 +1,17 @@
+# inference and evaluation (tested with Python 3.9, torch 2.8)
+torch>=2.1
+tiktoken>=0.6
+safetensors>=0.4
+numpy
+
+# optional: evals/lm_eval_harness.py
+# lm-eval==0.4.9.1
+# optional: evals/memory_latency.py, evals/tokenizer_fertility.py
+# transformers>=4.40
+# tokenizers>=0.19
+# optional: training/prepare_data.py and the WikiText download in evals/common.py
+# datasets>=2.19
+# tqdm
+# optional: tests and charts
+# pytest
+# matplotlib

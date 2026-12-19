@@ -1,0 +1,21 @@
+# weights and checkpoints are published as GitHub Release assets, not in git
+weights/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npz
+
+# local data / caches
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# secrets
+.env
+.env.*
+*.key

@@ -1,0 +1,38 @@
+{
+  "model": "EleutherAI/pythia-160m",
+  "limit": null,
+  "seconds": 662,
+  "lm_eval_version": "0.4.9.1",
+  "results": {
+    "arc_easy": {
+      "acc,none": 0.4364478114478115,
+      "acc_stderr,none": 0.010176569980111043,
+      "acc_norm,none": 0.39646464646464646,
+      "acc_norm_stderr,none": 0.010037412763064529
+    },
+    "hellaswag": {
+      "acc,none": 0.2837084246166102,
+      "acc_stderr,none": 0.004498757194493362,
+      "acc_norm,none": 0.3027285401314479,
+      "acc_norm_stderr,none": 0.004584997935360479
+    },
+    "lambada_openai": {
+      "perplexity,none": 37.25524900128641,
+      "perplexity_stderr,none": 1.4180018323265795,
+      "acc,none": 0.3537745002910926,
+      "acc_stderr,none": 0.006661428663512768
+    },
+    "piqa": {
+      "acc,none": 0.6229597388465724,
+      "acc_stderr,none": 0.011307569752543899,
+      "acc_norm,none": 0.6196953210010882,
+      "acc_norm_stderr,none": 0.011326620892570319
+    },
+    "wikitext": {
+      "word_perplexity,none": 33.11619623650525,
+      "byte_perplexity,none": 1.9242219389995099,
+      "bits_per_byte,none": 0.9442752085819422
+    }
+  },
+  "device": "mps (fp32), batch 4"
+}

@@ -1,0 +1,206 @@
+{
+  "Sparrow-64k": {
+    "eng_Latn": {
+      "tokens": 30849,
+      "fertility": 1.409,
+      "lossless": 0.996
+    },
+    "hin_Deva": {
+      "tokens": 36136,
+      "fertility": 1.409,
+      "lossless": 0.9022
+    },
+    "mar_Deva": {
+      "tokens": 33489,
+      "fertility": 1.758,
+      "lossless": 0.9941
+    },
+    "ben_Beng": {
+      "tokens": 34737,
+      "fertility": 1.781,
+      "lossless": 0.3982
+    },
+    "tam_Taml": {
+      "tokens": 36701,
+      "fertility": 2.188,
+      "lossless": 0.997
+    },
+    "tel_Telu": {
+      "tokens": 35308,
+      "fertility": 2.085,
+      "lossless": 0.9852
+    },
+    "code_roundtrip_exact": false,
+    "code_tokens": 4477
+  },
+  "gpt2": {
+    "eng_Latn": {
+      "tokens": 27044,
+      "fertility": 1.235,
+      "lossless": 1.0
+    },
+    "hin_Deva": {
+      "tokens": 200483,
+      "fertility": 7.818,
+      "lossless": 1.0
+    },
+    "mar_Deva": {
+      "tokens": 212668,
+      "fertility": 11.166,
+      "lossless": 1.0
+    },
+    "ben_Beng": {
+      "tokens": 258446,
+      "fertility": 13.25,
+      "lossless": 1.0
+    },
+    "tam_Taml": {
+      "tokens": 420177,
+      "fertility": 25.048,
+      "lossless": 1.0
+    },
+    "tel_Telu": {
+      "tokens": 350797,
+      "fertility": 20.711,
+      "lossless": 1.0
+    },
+    "code_roundtrip_exact": true,
+    "code_tokens": 4275
+  },
+  "cl100k_base": {
+    "eng_Latn": {
+      "tokens": 27182,
+      "fertility": 1.241,
+      "lossless": 1.0
+    },
+    "hin_Deva": {
+      "tokens": 129364,
+      "fertility": 5.045,
+      "lossless": 1.0
+    },
+    "mar_Deva": {
+      "tokens": 137410,
+      "fertility": 7.215,
+      "lossless": 1.0
+    },
+    "ben_Beng": {
+      "tokens": 157626,
+      "fertility": 8.081,
+      "lossless": 1.0
+    },
+    "tam_Taml": {
+      "tokens": 207772,
+      "fertility": 12.386,
+      "lossless": 1.0
+    },
+    "tel_Telu": {
+      "tokens": 225286,
+      "fertility": 13.301,
+      "lossless": 1.0
+    },
+    "code_roundtrip_exact": true,
+    "code_tokens": 2537
+  },
+  "o200k_base": {
+    "eng_Latn": {
+      "tokens": 26873,
+      "fertility": 1.227,
+      "lossless": 1.0
+    },
+    "hin_Deva": {
+      "tokens": 42292,
+      "fertility": 1.649,
+      "lossless": 1.0
+    },
+    "mar_Deva": {
+      "tokens": 48965,
+      "fertility": 2.571,
+      "lossless": 1.0
+    },
+    "ben_Beng": {
+      "tokens": 45592,
+      "fertility": 2.337,
+      "lossless": 1.0
+    },
+    "tam_Taml": {
+      "tokens": 53199,
+      "fertility": 3.171,
+      "lossless": 1.0
+    },
+    "tel_Telu": {
+      "tokens": 51863,
+      "fertility": 3.062,
+      "lossless": 1.0
+    },
+    "code_roundtrip_exact": true,
+    "code_tokens": 2532
+  },
+  "Sarvam-1": {
+    "eng_Latn": {
+      "tokens": 31422,
+      "fertility": 1.435,
+      "lossless": 1.0
+    },
+    "hin_Deva": {
+      "tokens": 35954,
+      "fertility": 1.402,
+      "lossless": 0.9951
+    },
+    "mar_Deva": {
+      "tokens": 33849,
+      "fertility": 1.777,
+      "lossless": 0.996
+    },
+    "ben_Beng": {
+      "tokens": 40283,
+      "fertility": 2.065,
+      "lossless": 1.0
+    },
+    "tam_Taml": {
+      "tokens": 36390,
+      "fertility": 2.169,
+      "lossless": 1.0
+    },
+    "tel_Telu": {
+      "tokens": 36250,
+      "fertility": 2.14,
+      "lossless": 0.9891
+    },
+    "code_roundtrip_exact": true,
+    "code_tokens": 3981
+  },
+  "Qwen2.5": {
+    "eng_Latn": {
+      "tokens": 27621,
+      "fertility": 1.261,
+      "lossless": 1.0
+    },
+    "hin_Deva": {
+      "tokens": 121973,
+      "fertility": 4.757,
+      "lossless": 0.9081
+    },
+    "mar_Deva": {
+      "tokens": 127661,
+      "fertility": 6.703,
+      "lossless": 1.0
+    },
+    "ben_Beng": {
+      "tokens": 138814,
+      "fertility": 7.116,
+      "lossless": 0.3982
+    },
+    "tam_Taml": {
+      "tokens": 168828,
+      "fertility": 10.064,
+      "lossless": 0.998
+    },
+    "tel_Telu": {
+      "tokens": 193195,
+      "fertility": 11.406,
+      "lossless": 0.999
+    },
+    "code_roundtrip_exact": true,
+    "code_tokens": 2597
+  }
+}

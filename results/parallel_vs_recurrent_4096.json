@@ -1,0 +1,57 @@
+{
+  "dataset": "wikitext-103-raw-v1 test",
+  "tokens": 4096,
+  "dtype": "float32",
+  "windows": [
+    {
+      "window": "0-1024",
+      "max_abs_logit_diff": 0.0001569,
+      "top1_agreement": 1.0,
+      "loss_parallel": 3.698,
+      "loss_recurrent": 3.698
+    },
+    {
+      "window": "1024-2048",
+      "max_abs_logit_diff": 0.001341,
+      "top1_agreement": 1.0,
+      "loss_parallel": 3.8651,
+      "loss_recurrent": 3.8651
+    },
+    {
+      "window": "2048-3072",
+      "max_abs_logit_diff": 0.002877,
+      "top1_agreement": 1.0,
+      "loss_parallel": 3.7104,
+      "loss_recurrent": 3.7104
+    },
+    {
+      "window": "3072-4096",
+      "max_abs_logit_diff": 0.001658,
+      "top1_agreement": 1.0,
+      "loss_parallel": 3.9915,
+      "loss_recurrent": 3.9915
+    }
+  ],
+  "state_norms": [
+    {
+      "position": 1024,
+      "retention_head0_state_norm": 62429.9,
+      "ttt_layer0_update_norm": 7445.5
+    },
+    {
+      "position": 2048,
+      "retention_head0_state_norm": 115827.1,
+      "ttt_layer0_update_norm": 14948.1
+    },
+    {
+      "position": 3072,
+      "retention_head0_state_norm": 166307.5,
+      "ttt_layer0_update_norm": 22391.5
+    },
+    {
+      "position": 4096,
+      "retention_head0_state_norm": 210571.5,
+      "ttt_layer0_update_norm": 29860.7
+    }
+  ]
+}

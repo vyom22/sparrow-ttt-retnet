@@ -1,0 +1,22 @@
+{
+  "tokens": 32768,
+  "dataset": "wikitext-103-raw-v1 test",
+  "loss": {
+    "baseline (all TTT on)": 4.0378,
+    "layer 0 off (eta=0.06396)": 7.9336,
+    "layer 1 off (eta=0.00052)": 4.0376,
+    "layer 2 off (eta=0.00057)": 4.0376,
+    "layer 3 off (eta=0.00080)": 4.0376,
+    "layer 4 off (eta=0.00061)": 4.0382,
+    "layer 5 off (eta=0.00111)": 4.0379,
+    "layer 6 off (eta=0.00175)": 4.0361,
+    "layer 7 off (eta=0.05859)": 4.2025,
+    "layer 8 off (eta=0.00107)": 4.0388,
+    "layer 9 off (eta=0.00145)": 4.0438,
+    "layer 10 off (eta=0.00153)": 4.0381,
+    "layer 11 off (eta=0.00040)": 4.0375,
+    "all 12 layers off": 7.7386,
+    "only layers 0 and 7 on": 4.0446,
+    "layers 0 and 7 off": 8.0286
+  }
+}

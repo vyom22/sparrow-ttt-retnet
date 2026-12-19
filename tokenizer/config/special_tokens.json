@@ -1,0 +1,38 @@
+{
+  "structural_tokens": [
+    "[UNK]",
+    "[PAD]",
+    "<|endoftext|>",
+    "<|startoftext|>"
+  ],
+  "clinical_structure_tokens": [
+    "<SOAP_NOTE>", "</SOAP_NOTE>",
+    "<SUBJECTIVE>", "</SUBJECTIVE>",
+    "<OBJECTIVE>", "</OBJECTIVE>",
+    "<ASSESSMENT>", "</ASSESSMENT>",
+    "<PLAN>", "</PLAN>",
+    "<DISCHARGE_SUMMARY>", "</DISCHARGE_SUMMARY>",
+    "<PRESCRIPTION>", "</PRESCRIPTION>"
+  ],
+  "pii_tokens": [
+    "<PATIENT_ID>", "<DOB>",
+    "<PHI>", "</PHI>"
+  ],
+  "medical_semantic_tokens": [
+    "<DRUG>", "</DRUG>",
+    "<DIAGNOSIS>", "</DIAGNOSIS>",
+    "<DOSAGE>", "</DOSAGE>",
+    "<LAB_VALUE>", "</LAB_VALUE>",
+    "<SYMPTOM>", "</SYMPTOM>",
+    "<ICD10>", "</ICD10>",
+    "<VITALS>", "</VITALS>"
+  ],
+  "language_context_tokens": [
+    "<HI>", "<EN>", "<TA>", "<BN>",
+    "<TE>", "<MR>", "<GU>", "<PA>"
+  ],
+  "healthcare_system_tokens": [
+    "<AYUSHMAN>", "<ASHA>", "<PHC>", "<CHC>",
+    "<PMJAY>", "<ABHA>"
+  ]
+}

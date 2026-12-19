@@ -1,0 +1,38 @@
+{
+  "model": "sparrow-154m-base (step 248,750)",
+  "limit": null,
+  "seconds": 1332,
+  "lm_eval_version": "0.4.9.1",
+  "results": {
+    "arc_easy": {
+      "acc,none": 0.4255050505050505,
+      "acc_stderr,none": 0.010145271182591025,
+      "acc_norm,none": 0.3872053872053872,
+      "acc_norm_stderr,none": 0.009995312065890345
+    },
+    "hellaswag": {
+      "acc,none": 0.27902808205536744,
+      "acc_stderr,none": 0.004476047101806605,
+      "acc_norm,none": 0.29038040231029677,
+      "acc_norm_stderr,none": 0.004530101869973154
+    },
+    "lambada_openai": {
+      "perplexity,none": 128.95961918912175,
+      "perplexity_stderr,none": 5.603740456752812,
+      "acc,none": 0.21521443819134484,
+      "acc_stderr,none": 0.005725629962515169
+    },
+    "piqa": {
+      "acc,none": 0.6180631120783461,
+      "acc_stderr,none": 0.011335942557505226,
+      "acc_norm,none": 0.6077257889009793,
+      "acc_norm_stderr,none": 0.01139184674407223
+    },
+    "wikitext": {
+      "word_perplexity,none": 66.18103463887122,
+      "byte_perplexity,none": 2.1902126130602775,
+      "bits_per_byte,none": 1.1310709250406714
+    }
+  },
+  "device": "mps (fp32)"
+}
